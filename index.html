@@ -11,8 +11,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="canonical" href="https://a88dv.github.io/redzone/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Redzone">
+  <meta property="og:title" content="Redzone - Cultura Digital, Gaming y Tecnología">
+  <meta property="og:description" content="Redzone es una plataforma de contenido sobre cultura digital, gaming, tecnología y estilo de vida. Artículos, guías y comunidad.">
+  <meta property="og:url" content="https://a88dv.github.io/redzone/">
+  <meta name="twitter:card" content="summary">
+  <script>(function(){try{var t=localStorage.getItem('rz-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
   <!-- NAVBAR -->
   <nav class="navbar" role="navigation" aria-label="Navegación principal">
@@ -24,6 +33,7 @@
         <a href="about.html">Acerca de</a>
         <a href="blog.html" class="nav-cta">Explorar</a>
       </div>
+      <button class="theme-toggle" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema"><svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></button>
       <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -31,7 +41,7 @@
   </nav>
 
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" id="main">
     <div class="container">
       <div class="hero-content">
         <div class="hero-badge">
@@ -211,19 +221,19 @@
       <div class="trending-list">
         <div class="trending-item fade-in">
           <span class="trending-num">01</span>
-          <div class="trending-info"><h4>GTA VI y el futuro de los mundos abiertos</h4><span>Gaming · 8 min</span></div>
+          <div class="trending-info"><h4><a href="post.html?id=mundos-abiertos">Mundos abiertos: de GTA V a las nuevas fronteras</a></h4><span>Gaming · 8 min</span></div>
         </div>
         <div class="trending-item fade-in">
           <span class="trending-num">02</span>
-          <div class="trending-info"><h4>Guía completa de desarrollo web 2026</h4><span>Tech · 12 min</span></div>
+          <div class="trending-info"><h4><a href="post.html?id=guia-desarrollo-web">Guía de inicio en desarrollo web</a></h4><span>Tech · 12 min</span></div>
         </div>
         <div class="trending-item fade-in">
           <span class="trending-num">03</span>
-          <div class="trending-info"><h4>Jujutsu Kaisen: análisis del final</h4><span>Anime · 10 min</span></div>
+          <div class="trending-info"><h4><a href="post.html?id=anime-generacion">Los anime que definieron una generación</a></h4><span>Anime · 10 min</span></div>
         </div>
         <div class="trending-item fade-in">
           <span class="trending-num">04</span>
-          <div class="trending-info"><h4>Lamine Yamal: la nueva era del fútbol</h4><span>Deportes · 7 min</span></div>
+          <div class="trending-info"><h4><a href="post.html?id=jovenes-promesas">Lamine Yamal, Mbappé y el futuro del fútbol</a></h4><span>Deportes · 7 min</span></div>
         </div>
       </div>
     </div>
@@ -242,7 +252,7 @@
           <div class="post-img"><div class="post-img-placeholder gaming"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/></svg></div></div>
           <div class="post-body">
             <span class="post-tag">Gaming</span>
-            <h3 class="post-title">La evolución de los mundos abiertos: de GTA V a las nuevas fronteras del gaming</h3>
+            <h3 class="post-title"><a href="post.html?id=mundos-abiertos">La evolución de los mundos abiertos: de GTA V a las nuevas fronteras</a></h3>
             <p class="post-excerpt">Los mundos abiertos han cambiado radicalmente en la última década. Desde los paisajes de Los Santos hasta los universos procedurales, analizamos cómo ha evolucionado la libertad en los videojuegos y qué nos espera.</p>
             <div class="post-meta"><div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div><span>8 min lectura</span></div>
           </div>
@@ -251,7 +261,7 @@
           <div class="post-img"><div class="post-img-placeholder tech"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div></div>
           <div class="post-body">
             <span class="post-tag">Tecnología</span>
-            <h3 class="post-title">Guía de inicio en desarrollo web: HTML, CSS y JavaScript</h3>
+            <h3 class="post-title"><a href="post.html?id=guia-desarrollo-web">Guía de inicio en desarrollo web: HTML, CSS y JavaScript</a></h3>
             <p class="post-excerpt">Todo lo que necesitas saber para comenzar tu camino como desarrollador web, desde los fundamentos hasta tu primer proyecto publicado.</p>
             <div class="post-meta"><div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div><span>12 min</span></div>
           </div>
@@ -260,7 +270,7 @@
           <div class="post-img"><div class="post-img-placeholder fitness"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg></div></div>
           <div class="post-body">
             <span class="post-tag">Fitness</span>
-            <h3 class="post-title">Alimentación y rendimiento: cómo tu dieta afecta tu productividad</h3>
+            <h3 class="post-title"><a href="post.html?id=alimentacion-rendimiento">Alimentación para el rendimiento: lo que realmente importa en tu dieta</a></h3>
             <p class="post-excerpt">La relación entre lo que comes y cómo rindes no es un mito. Consejos prácticos para mejorar tu energía diaria.</p>
             <div class="post-meta"><div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div><span>6 min</span></div>
           </div>
@@ -269,7 +279,7 @@
           <div class="post-img"><div class="post-img-placeholder anime"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></div></div>
           <div class="post-body">
             <span class="post-tag">Anime</span>
-            <h3 class="post-title">Los anime que definieron una generación: de AOT a Jujutsu Kaisen</h3>
+            <h3 class="post-title"><a href="post.html?id=anime-generacion">Los anime que definieron una generación: de AOT a Jujutsu Kaisen</a></h3>
             <p class="post-excerpt">Un recorrido por las series que marcaron la cultura anime moderna y por qué siguen resonando con millones de personas.</p>
             <div class="post-meta"><div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div><span>10 min</span></div>
           </div>
@@ -278,7 +288,7 @@
           <div class="post-img"><div class="post-img-placeholder deportes"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div></div>
           <div class="post-body">
             <span class="post-tag">Deportes</span>
-            <h3 class="post-title">Lamine Yamal, Mbappé y el futuro del fútbol mundial</h3>
+            <h3 class="post-title"><a href="post.html?id=jovenes-promesas">La era de las jóvenes promesas: Lamine Yamal, Mbappé y el futuro del fútbol</a></h3>
             <p class="post-excerpt">Una nueva generación de talentos está redefiniendo el deporte más popular del mundo.</p>
             <div class="post-meta"><div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div><span>7 min</span></div>
           </div>
@@ -287,7 +297,7 @@
           <div class="post-img"><div class="post-img-placeholder lifestyle"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div></div>
           <div class="post-body">
             <span class="post-tag">Lifestyle</span>
-            <h3 class="post-title">Productividad para estudiantes: organiza tu tiempo sin burnout</h3>
+            <h3 class="post-title"><a href="post.html?id=productividad-estudiantes">Productividad para estudiantes: organiza tu tiempo sin burnout</a></h3>
             <p class="post-excerpt">Técnicas prácticas para equilibrar estudio, proyectos y vida personal sin sacrificar tu salud mental.</p>
             <div class="post-meta"><div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div><span>7 min</span></div>
           </div>
@@ -322,13 +332,13 @@
           <p class="footer-desc">Plataforma de contenido sobre cultura digital, gaming, tecnología y estilo de vida.</p>
           <div class="footer-socials">
             <a href="https://github.com/a88dv" target="_blank" rel="noopener" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
-            <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
-            <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://instagram.com/redzone.web" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="contacto.html" aria-label="Contacto por correo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 13"/></svg></a>
           </div>
         </div>
         <div class="footer-col"><h4>Contenido</h4><a href="blog.html">Blog</a><a href="blog.html?cat=gaming">Gaming</a><a href="blog.html?cat=tech">Tecnología</a><a href="blog.html?cat=anime">Anime</a></div>
         <div class="footer-col"><h4>Más</h4><a href="blog.html?cat=lifestyle">Lifestyle</a><a href="blog.html?cat=deportes">Deportes</a><a href="blog.html?cat=fitness">Fitness</a></div>
-        <div class="footer-col"><h4>Proyecto</h4><a href="about.html">Acerca de</a><a href="#">Contacto</a><a href="#">Privacidad</a></div>
+        <div class="footer-col"><h4>Proyecto</h4><a href="about.html">Acerca de</a><a href="contacto.html">Contacto</a><a href="privacidad.html">Privacidad</a></div>
       </div>
       <div class="footer-bottom">
         <p>&copy; 2026 Redzone. Todos los derechos reservados.</p>

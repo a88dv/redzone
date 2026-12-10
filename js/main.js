@@ -36,16 +36,34 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-  // Blog filters
+  // Blog filters + search
   const filters = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.blog-grid .post-card');
+  const searchInput = document.getElementById('blog-search');
+  const noResults = document.querySelector('.no-results');
+  const resultsCount = document.querySelector('.results-count');
+  let currentCat = 'all';
+  let query = '';
+
+  const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+  function render() {
+    let visible = 0;
+    cards.forEach(card => {
+      const matchCat = currentCat === 'all' || card.dataset.category === currentCat;
+      const matchText = !query || normalize(card.textContent).includes(query);
+      const show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if (show) { visible++; card.classList.add('visible'); }
+    });
+    if (noResults) noResults.hidden = visible !== 0;
+    if (resultsCount) resultsCount.textContent = visible === 1 ? '1 artículo' : visible + ' artículos';
+  }
 
   function applyFilter(cat) {
+    currentCat = cat;
     filters.forEach(f => f.classList.toggle('active', f.dataset.filter === cat));
-    cards.forEach(card => {
-      const match = cat === 'all' || card.dataset.category === cat;
-      card.style.display = match ? '' : 'none';
-    });
+    render();
   }
 
   filters.forEach(btn => {
@@ -58,13 +76,46 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      query = normalize(searchInput.value.trim());
+      render();
+    });
+  }
+
   // Deep-link: blog.html?cat=gaming
   if (filters.length) {
     const initial = new URLSearchParams(window.location.search).get('cat');
-    if (initial && [...filters].some(f => f.dataset.filter === initial)) applyFilter(initial);
+    if (initial && [...filters].some(f => f.dataset.filter === initial)) applyFilter(initial); else render();
   }
 
-  // Newsletter form
+  // Theme toggle (claro / oscuro)
+  document.querySelectorAll('.theme-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('rz-theme', next); } catch (e) { /* sin almacenamiento */ }
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', next === 'light' ? '#f7f7fa' : '#0a0a0f');
+    });
+  });
+
+  // Formulario de contacto -> abre el cliente de correo (mailto)
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const d = new FormData(contactForm);
+      const subject = encodeURIComponent('[Redzone] ' + (d.get('asunto') || 'Contacto'));
+      const body = encodeURIComponent('Hola, soy ' + d.get('nombre') + ' (' + d.get('email') + ').\n\n' + d.get('mensaje'));
+      window.location.href = 'mailto:contacto.redzone@gmail.com?subject=' + subject + '&body=' + body;
+      const note = document.getElementById('form-status');
+      if (note) note.textContent = 'Se abrió tu aplicación de correo. Si no ocurre, escríbenos a contacto.redzone@gmail.com';
+    });
+  }
+
+  
+// Newsletter form
   const ctaForm = document.querySelector('.cta-form');
   if (ctaForm) {
     ctaForm.addEventListener('submit', (e) => {

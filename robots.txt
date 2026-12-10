@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a88dv.github.io/redzone/sitemap.xml
