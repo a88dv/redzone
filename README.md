@@ -4,7 +4,7 @@ Redzone es un sitio web de contenido sobre cultura digital, gaming, tecnología,
 
 ## Vista previa
 
-**[Ver sitio en vivo](https://a88dv.github.io/Maldito-s-Proyect-Web/)**
+**[Ver sitio en vivo](https://a88dv.github.io/redzone/)**
 
 ## Características
 
