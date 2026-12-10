@@ -40,18 +40,29 @@ document.addEventListener('DOMContentLoaded', () => {
   const filters = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.blog-grid .post-card');
 
+  function applyFilter(cat) {
+    filters.forEach(f => f.classList.toggle('active', f.dataset.filter === cat));
+    cards.forEach(card => {
+      const match = cat === 'all' || card.dataset.category === cat;
+      card.style.display = match ? '' : 'none';
+    });
+  }
+
   filters.forEach(btn => {
     btn.addEventListener('click', () => {
-      filters.forEach(f => f.classList.remove('active'));
-      btn.classList.add('active');
       const cat = btn.dataset.filter;
-
-      cards.forEach(card => {
-        const match = cat === 'all' || card.dataset.category === cat;
-        card.style.display = match ? '' : 'none';
-      });
+      applyFilter(cat);
+      const url = new URL(window.location);
+      if (cat === 'all') url.searchParams.delete('cat'); else url.searchParams.set('cat', cat);
+      history.replaceState(null, '', url);
     });
   });
+
+  // Deep-link: blog.html?cat=gaming
+  if (filters.length) {
+    const initial = new URLSearchParams(window.location.search).get('cat');
+    if (initial && [...filters].some(f => f.dataset.filter === initial)) applyFilter(initial);
+  }
 
   // Newsletter form
   const ctaForm = document.querySelector('.cta-form');
