@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Redzone</title>
+  <meta name="description" content="Artículos sobre gaming, tecnología, anime, deportes y estilo de vida en Redzone.">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="nav-brand" aria-label="Redzone - Inicio">
+        Redzone<span class="dot"></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="about.html">Acerca de</a>
+        <a href="blog.html" class="nav-cta">Explorar</a>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Blog</h1>
+      <p>Artículos, guías y análisis sobre los temas que mueven la cultura digital.</p>
+    </div>
+  </header>
+
+  <!-- FILTERS + GRID -->
+  <section>
+    <div class="container">
+      <div class="blog-filters fade-in">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="tech">Tecnología</button>
+        <button class="filter-btn" data-filter="anime">Anime</button>
+        <button class="filter-btn" data-filter="deportes">Deportes</button>
+        <button class="filter-btn" data-filter="fitness">Fitness</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+      </div>
+
+      <div class="blog-grid">
+
+        <!-- Gaming -->
+        <article class="post-card fade-in" data-category="gaming">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Gaming</span>
+            <h3 class="post-title">La evolución de los mundos abiertos: de GTA V a las nuevas fronteras</h3>
+            <p class="post-excerpt">Los mundos abiertos han cambiado radicalmente. Desde Los Santos hasta los universos procedurales, analizamos la libertad en los videojuegos.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>8 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="gaming">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Gaming</span>
+            <h3 class="post-title">Valorant vs CS2: qué los diferencia y cuál deberías jugar</h3>
+            <p class="post-excerpt">Dos titanes del FPS táctico compiten por la audiencia competitiva. Comparamos mecánicas, agentes y economía de juego.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>7 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="gaming">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Gaming</span>
+            <h3 class="post-title">Minecraft sigue vigente: por qué un juego de bloques domina después de 15 años</h3>
+            <p class="post-excerpt">La creatividad ilimitada, los mods y una comunidad masiva mantienen a Minecraft como el juego más vendido de la historia.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>6 min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tech -->
+        <article class="post-card fade-in" data-category="tech">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Tecnología</span>
+            <h3 class="post-title">Guía de inicio en desarrollo web: HTML, CSS y JavaScript</h3>
+            <p class="post-excerpt">Todo lo que necesitas para comenzar tu camino como desarrollador web, desde los fundamentos hasta tu primer proyecto publicado.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>12 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="tech">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Tecnología</span>
+            <h3 class="post-title">Python para principiantes: tu primer lenguaje de programación</h3>
+            <p class="post-excerpt">Python se ha convertido en el lenguaje más recomendado para empezar. Descubre por qué y cómo dar tus primeros pasos.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>10 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="tech">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Tecnología</span>
+            <h3 class="post-title">Bases de datos explicadas: MySQL, PostgreSQL y cuándo usar cada una</h3>
+            <p class="post-excerpt">Entender las bases de datos es fundamental para cualquier desarrollador. Comparamos las opciones más populares.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>9 min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Anime -->
+        <article class="post-card fade-in" data-category="anime">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Anime</span>
+            <h3 class="post-title">Los anime que definieron una generación: de AOT a Jujutsu Kaisen</h3>
+            <p class="post-excerpt">Un recorrido por las series que marcaron la cultura anime moderna y por qué siguen resonando.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>10 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="anime">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Anime</span>
+            <h3 class="post-title">Death Note: por qué sigue siendo el mejor thriller psicológico del anime</h3>
+            <p class="post-excerpt">Light vs L. Justicia vs poder. Después de casi dos décadas, Death Note mantiene su corona como referente del género.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>8 min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Deportes -->
+        <article class="post-card fade-in" data-category="deportes">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Deportes</span>
+            <h3 class="post-title">La era de las jóvenes promesas: Lamine Yamal, Mbappé y el futuro del fútbol</h3>
+            <p class="post-excerpt">Una nueva generación de talentos está redefiniendo el fútbol mundial. Analizamos a los jugadores que dominarán la próxima década.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>7 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="deportes">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Deportes</span>
+            <h3 class="post-title">Messi vs Cristiano: el debate eterno y lo que nos enseñan sobre la excelencia</h3>
+            <p class="post-excerpt">Más allá de las estadísticas, dos filosofías distintas que transformaron el deporte y la cultura del esfuerzo.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>9 min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Fitness -->
+        <article class="post-card fade-in" data-category="fitness">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Fitness</span>
+            <h3 class="post-title">Alimentación para el rendimiento: lo que realmente importa en tu dieta</h3>
+            <p class="post-excerpt">Deja de seguir dietas de moda. Estos son los principios nutricionales que realmente hacen diferencia en tu día a día.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>6 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card fade-in" data-category="fitness">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Fitness</span>
+            <h3 class="post-title">Tu primera rutina de gimnasio: guía sin complicaciones</h3>
+            <p class="post-excerpt">Empezar en el gym puede ser intimidante. Aquí tienes una rutina simple, efectiva y que puedes mantener.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>5 min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lifestyle -->
+        <article class="post-card fade-in" data-category="lifestyle">
+          <div class="post-img">
+            <div class="post-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(192,36,58,0.5)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+          </div>
+          <div class="post-body">
+            <span class="post-tag">Lifestyle</span>
+            <h3 class="post-title">Productividad para estudiantes: organiza tu tiempo sin burnout</h3>
+            <p class="post-excerpt">Técnicas prácticas para equilibrar estudio, proyectos y vida personal sin sacrificar tu salud mental.</p>
+            <div class="post-meta">
+              <div class="post-author"><div class="post-avatar">R</div><span>Redzone</span></div>
+              <span>7 min</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box fade-in">
+        <h2>No te pierdas nada</h2>
+        <p>Suscríbete y recibe los mejores artículos cada semana.</p>
+        <form class="cta-form" aria-label="Suscripción a newsletter">
+          <input type="email" placeholder="tu@correo.com" aria-label="Correo electrónico" required>
+          <button type="submit">Suscribirse</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Redzone<span class="dot"></span></div>
+          <p class="footer-desc">Plataforma de contenido sobre cultura digital, gaming, tecnología y estilo de vida.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contenido</h4>
+          <a href="blog.html">Blog</a>
+          <a href="blog.html">Gaming</a>
+          <a href="blog.html">Tecnología</a>
+          <a href="blog.html">Anime</a>
+        </div>
+        <div class="footer-col">
+          <h4>Más</h4>
+          <a href="blog.html">Lifestyle</a>
+          <a href="blog.html">Deportes</a>
+          <a href="blog.html">Fitness</a>
+        </div>
+        <div class="footer-col">
+          <h4>Proyecto</h4>
+          <a href="about.html">Acerca de</a>
+          <a href="#">Contacto</a>
+          <a href="#">Privacidad</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Redzone. Todos los derechos reservados.</p>
+        <p>Hecho con dedicación</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
